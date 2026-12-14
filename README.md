@@ -1,6 +1,6 @@
 # 👋 Hi, I'm Sumardi
 
-**Full Stack Developer** | **API Designer** | **AI Integration**
+**Full Stack Developer** | **API Designer** | **AI Integrator**
 
 I am a fullstack developer who specializes in building robust, scalable APIs and managing complex server-side state. My recent professional work includes engineering backend systems for a major fintech startup and a leading payment gateway company, handling secure transactions and high volume data. 
 
